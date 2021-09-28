@@ -1,1 +1,1 @@
-[/QuickStart_v01.01.pdf]
+[pdf/QuickStart_v01.01.pdf]
