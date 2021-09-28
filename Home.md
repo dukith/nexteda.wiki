@@ -1,1 +1,1 @@
-[pdf/QuickStart_v01.01.pdf]
+[Quick Start](pdf/QuickStart_v01.01.pdf "Quick Start")
