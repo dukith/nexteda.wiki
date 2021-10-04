@@ -3,7 +3,7 @@
 <br>
 
 ## Developer reference
-[HTML](doc/developer/html/index.html "HTML")
+[HTML](doc/developer/html/index.html)
 
 ## Sample project's executable modules
 [For Windows 64bit](release/sample_win64_20211003.zip "For Windows 64bit")
