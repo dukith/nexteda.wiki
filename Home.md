@@ -1,6 +1,8 @@
 ## Quick Starts
 [Quick starts (日本語)](pdf/QuickStart_JA_v01.01.pdf "Quick starts (日本語)")
 <br>
+[Quick starts (Tiếng Việt)](pdf/QuickStart_VN_v01.01.pdf "Quick starts (Tiếng Việt)")
+<br>
 
 ## API reference
 [HTML document](http://www.nexteda.com/api/v01.00/html/)
