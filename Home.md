@@ -1,5 +1,5 @@
 ## Quick Starts
-[Quick starts (日本語)](pdf/QuickStart_v01.01.pdf "Quick starts (日本語)")
+[Quick starts (日本語)](pdf/QuickStart_JA_v01.01.pdf "Quick starts (日本語)")
 <br>
 
 ## Developer reference
