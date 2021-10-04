@@ -2,8 +2,8 @@
 [Quick starts (日本語)](pdf/QuickStart_JA_v01.01.pdf "Quick starts (日本語)")
 <br>
 
-## Developer reference
-[HTML](http://nexteda.com/api/v01.00/html/)
+## API reference
+[HTML document](http://www.nexteda.com/api/v01.00/html/)
 
 ## Sample project's executable modules
 [For Windows 64bit](release/sample_win64_20211003.zip "For Windows 64bit")
