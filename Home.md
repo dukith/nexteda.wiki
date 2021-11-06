@@ -1,4 +1,6 @@
 ## Quick Starts
+[Quick starts (English)](pdf/QuickStart_EN_v01.01.pdf "Quick starts (English)")
+<br>
 [Quick starts (日本語)](pdf/QuickStart_JA_v01.01.pdf "Quick starts (日本語)")
 <br>
 [Quick starts (Tiếng Việt)](pdf/QuickStart_VN_v01.01.pdf "Quick starts (Tiếng Việt)")
